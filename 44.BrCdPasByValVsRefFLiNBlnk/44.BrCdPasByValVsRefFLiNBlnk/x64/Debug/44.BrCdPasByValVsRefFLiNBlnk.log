@@ -1,0 +1,46 @@
+﻿  main.cpp
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,7): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(129,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(129,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(129,2): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,2):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(129,7): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(138,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(138,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(138,2): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,2):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(138,7): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(142,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(142,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(142,2): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,2):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(142,7): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(144,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(144,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(144,2): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,2):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(144,7): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(155,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(155,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(155,2): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,2):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(155,7): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(159,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(159,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(159,2): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(125,2):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_BroCodeRepo\C++\FilliNBlnkFnL\44.BrCdPasByValVsRefFLiNBlnk\44.BrCdPasByValVsRefFLiNBlnk\main.cpp(159,7): error C2059: syntax error: '<<'
